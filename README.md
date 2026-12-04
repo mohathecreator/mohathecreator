@@ -2,7 +2,7 @@
 
 <p align="center">
   Dual student in Data Science & AI at DHBW Mannheim, based in Germany.<br>
-  I build robotics tools and automation in Python and C++.
+  I build AI projects and tools in Python and C++.
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 
 ## About me
 
-- Studying Data Science & AI in a dual program, with hands-on automation work in a Controlling department.
-- Drawn to robotics and autonomous systems: perception, simulation and mapping.
+- Studying Data Science & AI in a dual program, with hands-on automation and AI work at a company.
+- Drawn to robotics and autonomous systems: perception, simulation, mapping and more.
 - Working in German and English.
 
 ## Tech stack
@@ -31,8 +31,8 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording (on hold) | Python |
-| [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Advanced Programming course project | Python |
+| [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording to be used for Reinforcement Learning in the game 'Trackmania' (on hold | Python |
+| [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Reinforcement Learning project that lets a car drive itself in a simulation | Python, Gymnasium, MetaDrive |
 
 <!--
 | [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |
@@ -40,8 +40,8 @@
 
 ## Currently
 
-- **Building:** a 2D LiDAR simulator
-- **Learning:** Physical AI.
+- **Building:** 2D LiDAR simulator, Voice Recognition Tool
+- **Learning:** Machine Learning, Computer Vision, Physical AI
 
 ## GitHub stats
 
