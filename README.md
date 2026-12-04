@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Moha</h1>
+<h1 align="center">Hi, I'm Mohamed</h1>
 
 <p align="center">
   Dual student in Data Science & AI at DHBW Mannheim, based in Germany.<br>
