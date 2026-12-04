@@ -25,16 +25,18 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ## Featured projects
 
 | Project | What it does | Stack |
 |---|---|---|
-<!--| [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |-->
 | [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording (on hold) | Python |
 | [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Advanced Programming course project | Python |
+
+<!--
+| [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |
+-->
 
 ## Currently
 
