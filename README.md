@@ -32,7 +32,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |
+<!--| [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |-->
 | [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording (on hold) | Python |
 | [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Advanced Programming course project | Python |
 
