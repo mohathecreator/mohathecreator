@@ -45,11 +45,24 @@
 
 ## GitHub stats
 
-<p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mohathecreator&show_icons=true&hide_border=true&theme=tokyonight" />
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohathecreator&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
+<div align="center">
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api?username=mohathecreator&show_icons=true&hide_border=true&theme=tokyonight"
+    alt="GitHub Stats"
+  />
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohathecreator&layout=compact&hide_border=true&theme=tokyonight"
+    alt="Top Languages"
+  />
+</div>
 
-<p align="center">
-  <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=mohathecreator&hide_border=true&theme=tokyonight" />
-</p>
+<br/>
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=mohathecreator&hide_border=true&theme=tokyonight"
+    alt="GitHub Streak"
+  />
+</div>
