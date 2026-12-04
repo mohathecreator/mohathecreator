@@ -31,7 +31,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording to be used for Reinforcement Learning in the game 'Trackmania' (on hold | Python |
+| [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording to be used for Reinforcement Learning in the game 'Trackmania' (on hold) | Python |
 | [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Reinforcement Learning project that lets a car drive itself in a simulation | Python, Gymnasium, MetaDrive |
 
 <!--
