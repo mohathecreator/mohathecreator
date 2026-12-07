@@ -40,7 +40,7 @@
 
 ## Currently
 
-- **Building:** 2D LiDAR simulator, Voice Recognition Tool
+- **Building:** Mnemosnye, voice-aware memory architecture
 - **Learning:** Machine Learning, Computer Vision, Physical AI
 
 ## GitHub stats
