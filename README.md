@@ -22,7 +22,6 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -31,8 +30,9 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [TrackAI](https://github.com/mohathecreator/TrackAI) | Tooling to capture frames and inputs for data recording to be used for Reinforcement Learning in the game 'Trackmania' (on hold) | Python |
 | [CleanDrive](https://github.com/mohathecreator/CleanDrive) | Reinforcement Learning project that lets a car drive itself in a simulation | Python, Gymnasium, MetaDrive |
+| [Mnemosyne](https://github.com/mohathecreator/mnemosyne) | Voice-aware memory architecture combining speaker recognition, persistent memory, and identity-based access control. In Progress | Python |
+| [Turbofan Anomaly Detection](https://github.com/mohathecreator/turbofan-anomaly-detection) |Unsupervised anomaly detection for predictive maintenance on NASA C-MAPSS turbofan data for an university project | Python |
 
 <!--
 | [LiDAR Simulator](https://github.com/mohathecreator/REPLACE-LIDAR-REPO) | 2D LiDAR simulator publishing `LaserScan` on `/scan`, visualized in RViz2 | C++, ROS 2 Jazzy |
@@ -40,21 +40,16 @@
 
 ## Currently
 
-- **Building:** Mnemosnye, voice-aware memory architecture
-- **Learning:** Machine Learning, Computer Vision, Physical AI
+- **Building:** Mnemosyne, voice-aware memory architecture
+- **Learning:** Machine Learning, Computer Audition, Computer Vision, Physical AI
 
 ## GitHub stats
 
 <div align="center">
   <img
     height="180"
-    src="https://github-stats-extended.vercel.app/api?username=mohathecreator&show_icons=true&hide_border=true&theme=tokyonight"
+    src="https://github-stats-extended.vercel.app/api?username=mohathecreator&show_icons=true&hide_border=true&theme=cobalt2"
     alt="GitHub Stats"
-  />
-  <img
-    height="180"
-    src="https://github-stats-extended.vercel.app/api/top-langs/?username=mohathecreator&layout=compact&hide_border=true&theme=tokyonight"
-    alt="Top Languages"
   />
 </div>
 
@@ -62,7 +57,7 @@
 
 <div align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=mohathecreator&hide_border=true&theme=tokyonight"
+    src="https://streak-stats.demolab.com/?user=mohathecreator&hide_border=true&theme=cobalt2"
     alt="GitHub Streak"
   />
 </div>
